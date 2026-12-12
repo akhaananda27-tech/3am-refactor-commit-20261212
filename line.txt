@@ -1,0 +1,1 @@
+refactor: merged all 47 config files into one config that configures itself, it is awake now and it agrees with all my choices
